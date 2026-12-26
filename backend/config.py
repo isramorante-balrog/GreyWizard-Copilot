@@ -1,4 +1,4 @@
-"""Configuration loading for the Meeting Copilot backend.
+"""Configuration loading for the GreyWizard Copilot backend.
 
 Reads config.json from the project root and merges it over built-in defaults,
 so a partial config.json is always valid.

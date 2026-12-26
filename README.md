@@ -1,4 +1,4 @@
-# Meeting Copilot
+# GreyWizard Copilot
 
 A desktop copilot for live calls. It listens to a Zoom / Teams / Meet call (system audio plus your microphone),
 transcribes it in real time, and streams a suggested spoken answer into a small always-on-top window (the HUD)
@@ -6,7 +6,7 @@ while the other person is still finishing their sentence. English and Spanish, s
 
 Electron (HUD) + Python (audio, transcription, prompting). Runs from source; one launcher installs what is missing.
 
-**Version 1.0.0 · MIT licence · Windows 10/11 first-class, macOS/Linux supported with fewer audio options**
+**Version 1.0.8 · MIT licence · Windows 10/11 first-class, macOS/Linux supported with fewer audio options**
 
 ## What it does
 
@@ -27,7 +27,7 @@ Electron (HUD) + Python (audio, transcription, prompting). Runs from source; one
 ## Install and run
 
 1. Download the repository (green **Code** button → *Download ZIP*, or `git clone`) into a folder you can write to.
-2. **Windows**: double-click `Meeting Copilot.cmd`. **macOS**: double-click `Meeting Copilot.command`.
+2. **Windows**: double-click `GreyWizard Copilot.cmd`. **macOS**: double-click `GreyWizard Copilot.command`.
    **Linux**: `bash scripts/bootstrap.sh`.
    The launcher installs Node.js and Python 3.12 if they are missing (winget / Homebrew), creates
    `backend/.venv`, installs the packages and starts the app. The first run takes a few minutes; later runs take seconds.
@@ -126,3 +126,5 @@ Layout: `electron/` (main process, updater, renderer), `backend/` (server, trans
 providers), `scripts/` (launchers), `data/bank/` (shared documents), `profiles/` (created at run time).
 
 Issues and pull requests are welcome.
+
+It was called Meeting Copilot until version 1.0.7.

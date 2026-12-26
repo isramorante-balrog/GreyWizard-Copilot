@@ -79,7 +79,7 @@ if [ "$OS" = "Darwin" ] && ! "$VPY" -c "import sounddevice as sd; import sys; sy
 fi
 
 [ "$NO_LAUNCH" = 1 ] && { ok "verification complete"; exit 0; }
-step "Launching Meeting Copilot"
+step "Launching GreyWizard Copilot"
 unset CLAUDECODE CLAUDE_CODE_ENTRYPOINT
 ARGS=(.); [ "$NO_AUDIO" = 1 ] && ARGS+=(--no-audio)
 nohup node_modules/.bin/electron "${ARGS[@]}" >> logs/launcher.log 2>&1 &

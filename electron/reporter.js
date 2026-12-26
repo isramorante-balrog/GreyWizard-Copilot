@@ -120,17 +120,20 @@ class Reporter {
   }
 
   /** Create the issue through the API (maintainer token). Resolves with the issue URL. */
-  postIssue(report) {
+  postIssue(report, target = null) {
     const { repo, token } = this.cfg();
     return new Promise((resolve, reject) => {
       if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { reject(new Error('reports.repo must look like "owner/name"')); return; }
       const data = JSON.stringify({ title: report.title, body: report.body.slice(0, 60000), labels: ['report'] });
-      const req = https.request({ hostname: 'api.github.com', path: `/repos/${repo}/issues`, method: 'POST', timeout: 20000,
+      const req = https.request({ hostname: 'api.github.com', path: target || `/repos/${repo}/issues`, method: 'POST', timeout: 20000,
         headers: { 'User-Agent': 'meeting-copilot-reporter', Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`,
           'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data) } }, (res) => {
         const chunks = [];
         res.on('data', (c) => chunks.push(c));
         res.on('end', () => {
+          // GitHub answers this way when the repository changed its name
+          const to = [307, 308].includes(res.statusCode) && !target && res.headers.location ? new URL(res.headers.location, 'https://api.github.com') : null;
+          if (to && to.origin === 'https://api.github.com') { this.postIssue(report, to.pathname + to.search).then(resolve, reject); return; }
           let j = {};
           try { j = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch {}
           if (res.statusCode === 201 && j.html_url) resolve(j.html_url);

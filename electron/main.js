@@ -1,6 +1,6 @@
 'use strict';
 /**
- * Meeting Copilot — Electron main process.
+ * GreyWizard Copilot — Electron main process.
  *
  *  - One BrowserWindow with two modes:
  *      setup : solid dashboard (profiles, documents, bank, playbook, audio, past sessions)
@@ -58,6 +58,7 @@ console.error = logLine;
 
 const DEFAULT_CONFIG = {
   backend: { host: '127.0.0.1', port: 8765, python: '' },
+  // The first name of the repository. GitHub sends it to the current one, so it answers before and after the change of name.
   updates: { enabled: true, auto_install: true, repo: 'isramorante-balrog/meeting-copilot', check_hours: 6 },
   // Problem reports become GitHub issues on `repo`. Without a token the browser opens a pre-filled issue;
   // with a maintainer token (Issues: read/write) they are created directly. See electron/reporter.js.

@@ -1,7 +1,7 @@
 #requires -Version 7.0
 <#
 .SYNOPSIS
-  One-time setup for Meeting Copilot (Windows / macOS / Linux, PowerShell 7).
+  One-time setup for GreyWizard Copilot (Windows / macOS / Linux, PowerShell 7).
 .DESCRIPTION
   Verifies Node, Python and the Claude Code CLI, creates backend/.venv,
   installs Python requirements and npm dependencies, and creates /context.
