@@ -1,6 +1,6 @@
 {
   "name": "meeting-copilot",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Real-time meeting copilot: live transcription (Deepgram / Whisper) and streaming AI answers (Claude, ChatGPT, Gemini, Grok, DeepSeek) in an always-on-top HUD. Electron + Python.",
   "main": "electron/main.js",
   "scripts": {
@@ -19,13 +19,13 @@
     "electron": "^33.0.0"
   },
   "license": "MIT",
-  "author": "Meeting Copilot contributors",
+  "author": "GreyWizard Copilot contributors",
   "repository": {
     "type": "git",
-    "url": "https://github.com/isramorante-balrog/meeting-copilot.git"
+    "url": "https://github.com/isramorante-balrog/GreyWizard-Copilot.git"
   },
-  "homepage": "https://github.com/isramorante-balrog/meeting-copilot#readme",
+  "homepage": "https://github.com/isramorante-balrog/GreyWizard-Copilot#readme",
   "bugs": {
-    "url": "https://github.com/isramorante-balrog/meeting-copilot/issues"
+    "url": "https://github.com/isramorante-balrog/GreyWizard-Copilot/issues"
   }
 }

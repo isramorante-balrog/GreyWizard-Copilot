@@ -100,9 +100,9 @@ Everything below is applied **live** (no restart) and saved to `config.json`:
 ## Project structure
 
 ```
-meeting-copilot/
-├─ Meeting Copilot.cmd          # Windows double-click launcher (self-installing)
-├─ Meeting Copilot.command      # macOS/Linux double-click launcher (self-installing)
+GreyWizard-Copilot/
+├─ GreyWizard Copilot.cmd          # Windows double-click launcher (self-installing)
+├─ GreyWizard Copilot.command      # macOS/Linux double-click launcher (self-installing)
 ├─ config.json                  # all tunables (ports, hotkeys, audio, STT, LLM, language, context)
 ├─ package.json                 # Electron + ws
 ├─ electron/
@@ -167,7 +167,7 @@ dry-run (no audio) → Phase 5 Knowledge base → Phase 6 Live HUD → Phase 7 T
 ## Phase 1 — Setup
 
 ```pwsh
-cd <path>\meeting-copilot
+cd <path>\GreyWizard-Copilot
 pwsh .\scripts\setup.ps1
 # options:
 #   -Python python3.12   interpreter used to create backend\.venv

@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Double-click launcher for macOS (and Linux). Installs missing dependencies, then starts the HUD.
-set -e
+# The previous name of the launcher. Versions up to 1.0.7 open this file after an update.
 cd "$(dirname "$0")"
 exec bash scripts/bootstrap.sh "$@"

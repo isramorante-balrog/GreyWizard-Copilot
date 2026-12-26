@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.8 — 2026-12-26
+
+### Changed
+- Meeting Copilot is now called **GreyWizard Copilot**. It is the same app: profiles, documents, keys and logs stay, and
+  the update installs by itself as always.
+- The launchers are now `GreyWizard Copilot.cmd` and `GreyWizard Copilot.command`. The ones with the previous name
+  still work, so existing shortcuts keep opening the app.
+
 ## 1.0.7 — 2026-11-18
 
 ### Fixed

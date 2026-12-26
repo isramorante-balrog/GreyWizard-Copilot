@@ -1,4 +1,4 @@
-"""Meeting Copilot backend: audio -> STT engine (Deepgram Nova-3 streaming | local faster-whisper | Groq
+"""GreyWizard Copilot backend: audio -> STT engine (Deepgram Nova-3 streaming | local faster-whisper | Groq
 whisper-large-v3-turbo, see transcriber.py) -> LLM, served over a local WebSocket.
 
 Run:  python server.py [--config ../config.json] [--list-devices] [--no-audio]
@@ -2233,7 +2233,7 @@ def _watch_parent(pid: int) -> None:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Meeting Copilot backend")
+    ap = argparse.ArgumentParser(description="GreyWizard Copilot backend")
     ap.add_argument("--parent-pid", type=int, default=0, help="exit when this process disappears")
     ap.add_argument("--config", default=None, help="path to config.json (default: ../config.json)")
     ap.add_argument("--list-devices", action="store_true", help="print audio devices and exit")

@@ -19,4 +19,4 @@ jobs:
         run: |
           # a release drafted in the GitHub UI already exists for this tag: nothing to do
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || \
-            gh release create "$GITHUB_REF_NAME" --title "Meeting Copilot $GITHUB_REF_NAME" --notes-file CHANGELOG.md --verify-tag
+            gh release create "$GITHUB_REF_NAME" --title "GreyWizard Copilot $GITHUB_REF_NAME" --notes-file CHANGELOG.md --verify-tag

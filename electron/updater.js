@@ -201,7 +201,7 @@ class Updater {
     let pkg;
     try { pkg = JSON.parse(fs.readFileSync(path.join(dir, 'package.json'), 'utf8')); } catch { throw new Error('downloaded archive has no package.json'); }
     if (!fs.existsSync(path.join(dir, 'electron', 'main.js')) || !fs.existsSync(path.join(dir, 'backend', 'server.py'))) {
-      throw new Error('downloaded archive is not a Meeting Copilot source tree');
+      throw new Error('downloaded archive is not a GreyWizard Copilot source tree');
     }
     if (!isNewer(pkg.version, this.currentVersion())) throw new Error(`archive version ${pkg.version} is not newer than ${this.currentVersion()}`);
     this.staged = { dir, version: pkg.version, tmp };
@@ -248,8 +248,8 @@ class Updater {
 
   restart() {
     const win = process.platform === 'win32';
-    const launcher = win ? path.join(this.root, 'Meeting Copilot.cmd')
-      : process.platform === 'darwin' ? path.join(this.root, 'Meeting Copilot.command') : path.join(this.root, 'scripts', 'bootstrap.sh');
+    const launcher = win ? path.join(this.root, 'GreyWizard Copilot.cmd')
+      : process.platform === 'darwin' ? path.join(this.root, 'GreyWizard Copilot.command') : path.join(this.root, 'scripts', 'bootstrap.sh');
     try {
       if (win) spawn('cmd.exe', ['/c', 'start', '""', '/min', launcher], { cwd: this.root, detached: true, stdio: 'ignore', windowsHide: true }).unref();
       else spawn('/bin/sh', [launcher], { cwd: this.root, detached: true, stdio: 'ignore' }).unref();

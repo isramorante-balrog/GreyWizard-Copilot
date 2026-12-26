@@ -1,7 +1,7 @@
 #requires -Version 7.0
 <#
 .SYNOPSIS
-  Launch the Meeting Copilot HUD (Electron spawns the Python backend itself).
+  Launch the GreyWizard Copilot HUD (Electron spawns the Python backend itself).
 .PARAMETER NoAudio
   Start without microphone/loopback capture (use ws_probe.py to inject text).
 .PARAMETER DebugTools
@@ -24,5 +24,5 @@ if ($DebugTools) { $electronArgs += "--debug" }
 Remove-Item Env:CLAUDECODE -ErrorAction SilentlyContinue
 Remove-Item Env:CLAUDE_CODE_ENTRYPOINT -ErrorAction SilentlyContinue
 
-Write-Host "Starting Meeting Copilot HUD..." -ForegroundColor Cyan
+Write-Host "Starting GreyWizard Copilot HUD..." -ForegroundColor Cyan
 npx electron @electronArgs

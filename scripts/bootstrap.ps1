@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Self-contained launcher for Meeting Copilot (Windows). Runs on Windows PowerShell 5.1 or pwsh 7.
+  Self-contained launcher for GreyWizard Copilot (Windows). Runs on Windows PowerShell 5.1 or pwsh 7.
 .DESCRIPTION
   Checks every dependency and installs whatever is missing (Node.js LTS, Python 3.12 via winget,
   Python packages in backend\.venv, npm packages), then launches the HUD.
@@ -150,7 +150,7 @@ if (-not (Test-Path (Join-Path $Root "context"))) { New-Item -ItemType Directory
 
 # ----------------------------------------------------------------- 9. launch
 if ($NoLaunch) { Ok "verification complete (-NoLaunch)"; exit 0 }
-Step "Launching Meeting Copilot"
+Step "Launching GreyWizard Copilot"
 Remove-Item Env:CLAUDECODE -ErrorAction SilentlyContinue
 Remove-Item Env:CLAUDE_CODE_ENTRYPOINT -ErrorAction SilentlyContinue
 $electronArgs = @(".")
